@@ -181,7 +181,7 @@ sync_notifier_links_into_json() {
           --arg mnot "$mastodon_notified" \
           --arg qnot "$mqtt_notified" \
           --arg wnot "$webhook_notified" \
-          '. + {($idx): {
+          '. + {($idx): ({
             "discord:link": $dlink,
             "discord:notified": $dnot,
             "bsky:link": $blink,
